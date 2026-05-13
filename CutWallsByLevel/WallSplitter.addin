@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<Name>CutWallsByLevel</Name>
+		<Assembly>.\CutWallsByLevel.dll</Assembly>
+		<AddInId>889C173A-9686-4F28-8A57-F55C81CB74D9</AddInId>
+		<FullClassName>CutWallsByLevel.APP.WallCutterAPP</FullClassName>
+		<Text>WallCutter</Text>
+		<Description>CutWallsByLevels</Description>
+		<VendorId>MZ</VendorId>
+		<VendorDescription>Mazen</VendorDescription>
+		<VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+
+	</AddIn>
+</RevitAddIns>
+
